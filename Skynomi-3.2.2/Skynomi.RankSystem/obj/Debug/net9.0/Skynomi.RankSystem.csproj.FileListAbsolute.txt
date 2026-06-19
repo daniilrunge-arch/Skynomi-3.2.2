@@ -1,0 +1,16 @@
+C:\Users\ПК\Desktop\Skynomi-3.2.1\Skynomi.RankSystem\obj\Debug\net9.0\Skynomi.RankSystem.csproj.AssemblyReference.cache
+C:\Users\ПК\Desktop\Skynomi-3.2.1\Skynomi.RankSystem\obj\Debug\net9.0\Skynomi.RankSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ПК\Desktop\Skynomi-3.2.1\Skynomi.RankSystem\obj\Debug\net9.0\Skynomi.RankSystem.AssemblyInfoInputs.cache
+C:\Users\ПК\Desktop\Skynomi-3.2.1\Skynomi.RankSystem\obj\Debug\net9.0\Skynomi.RankSystem.AssemblyInfo.cs
+C:\Users\ПК\Desktop\Skynomi-3.2.1\Skynomi.RankSystem\obj\Debug\net9.0\Skynomi.RankSystem.csproj.CoreCompileInputs.cache
+C:\Users\ПК\Desktop\Skynomi-3.2.1\Skynomi.RankSystem\bin\Debug\net9.0\HttpServer.dll
+C:\Users\ПК\Desktop\Skynomi-3.2.1\Skynomi.RankSystem\bin\Debug\net9.0\Skynomi.RankSystem.deps.json
+C:\Users\ПК\Desktop\Skynomi-3.2.1\Skynomi.RankSystem\bin\Debug\net9.0\Skynomi.RankSystem.dll
+C:\Users\ПК\Desktop\Skynomi-3.2.1\Skynomi.RankSystem\bin\Debug\net9.0\Skynomi.RankSystem.pdb
+C:\Users\ПК\Desktop\Skynomi-3.2.1\Skynomi.RankSystem\bin\Debug\net9.0\Skynomi.dll
+C:\Users\ПК\Desktop\Skynomi-3.2.1\Skynomi.RankSystem\bin\Debug\net9.0\Skynomi.pdb
+C:\Users\ПК\Desktop\Skynomi-3.2.1\Skynomi.RankSystem\obj\Debug\net9.0\Skynomi..8567623E.Up2Date
+C:\Users\ПК\Desktop\Skynomi-3.2.1\Skynomi.RankSystem\obj\Debug\net9.0\Skynomi.RankSystem.dll
+C:\Users\ПК\Desktop\Skynomi-3.2.1\Skynomi.RankSystem\obj\Debug\net9.0\refint\Skynomi.RankSystem.dll
+C:\Users\ПК\Desktop\Skynomi-3.2.1\Skynomi.RankSystem\obj\Debug\net9.0\Skynomi.RankSystem.pdb
+C:\Users\ПК\Desktop\Skynomi-3.2.1\Skynomi.RankSystem\obj\Debug\net9.0\ref\Skynomi.RankSystem.dll

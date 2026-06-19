@@ -1,0 +1,16 @@
+C:\Users\ПК\Desktop\Skynomi-3.2.1\Skynomi.Shop\bin\Debug\net9.0\HttpServer.dll
+C:\Users\ПК\Desktop\Skynomi-3.2.1\Skynomi.Shop\bin\Debug\net9.0\Skynomi.Shop.deps.json
+C:\Users\ПК\Desktop\Skynomi-3.2.1\Skynomi.Shop\bin\Debug\net9.0\Skynomi.Shop.dll
+C:\Users\ПК\Desktop\Skynomi-3.2.1\Skynomi.Shop\bin\Debug\net9.0\Skynomi.Shop.pdb
+C:\Users\ПК\Desktop\Skynomi-3.2.1\Skynomi.Shop\bin\Debug\net9.0\Skynomi.dll
+C:\Users\ПК\Desktop\Skynomi-3.2.1\Skynomi.Shop\bin\Debug\net9.0\Skynomi.pdb
+C:\Users\ПК\Desktop\Skynomi-3.2.1\Skynomi.Shop\obj\Debug\net9.0\Skynomi.Shop.csproj.AssemblyReference.cache
+C:\Users\ПК\Desktop\Skynomi-3.2.1\Skynomi.Shop\obj\Debug\net9.0\Skynomi.Shop.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ПК\Desktop\Skynomi-3.2.1\Skynomi.Shop\obj\Debug\net9.0\Skynomi.Shop.AssemblyInfoInputs.cache
+C:\Users\ПК\Desktop\Skynomi-3.2.1\Skynomi.Shop\obj\Debug\net9.0\Skynomi.Shop.AssemblyInfo.cs
+C:\Users\ПК\Desktop\Skynomi-3.2.1\Skynomi.Shop\obj\Debug\net9.0\Skynomi.Shop.csproj.CoreCompileInputs.cache
+C:\Users\ПК\Desktop\Skynomi-3.2.1\Skynomi.Shop\obj\Debug\net9.0\Skynomi..60D23C1D.Up2Date
+C:\Users\ПК\Desktop\Skynomi-3.2.1\Skynomi.Shop\obj\Debug\net9.0\Skynomi.Shop.dll
+C:\Users\ПК\Desktop\Skynomi-3.2.1\Skynomi.Shop\obj\Debug\net9.0\refint\Skynomi.Shop.dll
+C:\Users\ПК\Desktop\Skynomi-3.2.1\Skynomi.Shop\obj\Debug\net9.0\Skynomi.Shop.pdb
+C:\Users\ПК\Desktop\Skynomi-3.2.1\Skynomi.Shop\obj\Debug\net9.0\ref\Skynomi.Shop.dll

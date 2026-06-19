@@ -1,0 +1,20 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net9.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+		<PlatformTarget>AnyCPU</PlatformTarget>
+	</PropertyGroup>
+
+	<PropertyGroup>
+		<Version>3.2.1</Version>
+		<FileVersion>3.2.1.0</FileVersion>
+		<AssemblyVersion>3.2.1.0</AssemblyVersion>
+		<InformationalVersion>3.2.1</InformationalVersion>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="TShock" Version="6.1.0" />
+	</ItemGroup>
+</Project>

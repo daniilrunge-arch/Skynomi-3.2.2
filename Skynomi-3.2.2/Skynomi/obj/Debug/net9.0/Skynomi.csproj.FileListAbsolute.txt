@@ -1,0 +1,13 @@
+C:\Users\ПК\Desktop\Skynomi-3.2.1\Skynomi\obj\Debug\net9.0\Skynomi.csproj.AssemblyReference.cache
+C:\Users\ПК\Desktop\Skynomi-3.2.1\Skynomi\obj\Debug\net9.0\Skynomi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ПК\Desktop\Skynomi-3.2.1\Skynomi\obj\Debug\net9.0\Skynomi.AssemblyInfoInputs.cache
+C:\Users\ПК\Desktop\Skynomi-3.2.1\Skynomi\obj\Debug\net9.0\Skynomi.AssemblyInfo.cs
+C:\Users\ПК\Desktop\Skynomi-3.2.1\Skynomi\obj\Debug\net9.0\Skynomi.csproj.CoreCompileInputs.cache
+C:\Users\ПК\Desktop\Skynomi-3.2.1\Skynomi\bin\Debug\net9.0\HttpServer.dll
+C:\Users\ПК\Desktop\Skynomi-3.2.1\Skynomi\bin\Debug\net9.0\Skynomi.deps.json
+C:\Users\ПК\Desktop\Skynomi-3.2.1\Skynomi\bin\Debug\net9.0\Skynomi.dll
+C:\Users\ПК\Desktop\Skynomi-3.2.1\Skynomi\bin\Debug\net9.0\Skynomi.pdb
+C:\Users\ПК\Desktop\Skynomi-3.2.1\Skynomi\obj\Debug\net9.0\Skynomi.dll
+C:\Users\ПК\Desktop\Skynomi-3.2.1\Skynomi\obj\Debug\net9.0\refint\Skynomi.dll
+C:\Users\ПК\Desktop\Skynomi-3.2.1\Skynomi\obj\Debug\net9.0\Skynomi.pdb
+C:\Users\ПК\Desktop\Skynomi-3.2.1\Skynomi\obj\Debug\net9.0\ref\Skynomi.dll
